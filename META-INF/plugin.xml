@@ -1,0 +1,12 @@
+<idea-plugin>
+    <id>dev.binaryhype.theme.dark</id>
+    <name>Binary Hype Dark</name>
+    <version>1.0.1</version>
+    <vendor email="local@example.invalid">Custom</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="dev.binaryhype.theme.dark" path="/BinaryHypeDark.theme.json" />
+    </extensions>
+</idea-plugin>
