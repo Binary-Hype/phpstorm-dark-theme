@@ -112,12 +112,12 @@
     "Separator.foreground": "#1A1A1A",
     "ProgressBar.foreground": "#05c59b",
     "ProgressBar.background": "#1A1A1A",
-    "FileColor.Green": "#C3E88D22",
-    "FileColor.Yellow": "#FFCB6B22",
-    "FileColor.Red": "#F0717822",
-    "FileColor.Blue": "#05c59b22",
-    "FileColor.Violet": "#C792EA22",
-    "VersionControl.Log.Commit.currentBranchBackground": "#05c59b22"
+    "FileColor.Green": "#C3E88D0D",
+    "FileColor.Yellow": "#FFCB6B0D",
+    "FileColor.Red": "#F071780D",
+    "FileColor.Blue": "#05c59b0D",
+    "FileColor.Violet": "#C792EA0D",
+    "VersionControl.Log.Commit.currentBranchBackground": "#05c59b14"
   },
   "icons": {
     "ColorPalette": {

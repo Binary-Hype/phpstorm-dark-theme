@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>dev.binaryhype.theme.dark</id>
     <name>Binary Hype Dark</name>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <vendor email="local@example.invalid">Custom</vendor>
 
     <depends>com.intellij.modules.platform</depends>
