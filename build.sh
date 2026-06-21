@@ -31,6 +31,7 @@ jar_entries = [
     (root / 'META-INF' / 'plugin.xml', 'META-INF/plugin.xml'),
     (root / 'BinaryHypeDark.theme.json', 'BinaryHypeDark.theme.json'),
     (root / 'BinaryHypeDark.xml', 'BinaryHypeDark.xml'),
+    (root / 'META-INF' / 'pluginIcon.png', 'META-INF/pluginIcon.png'),
 ]
 
 with zipfile.ZipFile(jar_path, 'w', compression=zipfile.ZIP_DEFLATED) as jar:
