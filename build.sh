@@ -10,12 +10,12 @@ import zipfile
 from pathlib import Path
 
 root = Path('.')
-json.loads((root / 'BinaryHypeDark.theme.json').read_text())
+json.loads((root / 'BinaryHypeTheme.theme.json').read_text())
 
 required_files = [
     root / 'META-INF' / 'plugin.xml',
-    root / 'BinaryHypeDark.theme.json',
-    root / 'BinaryHypeDark.xml',
+    root / 'BinaryHypeTheme.theme.json',
+    root / 'BinaryHypeTheme.xml',
 ]
 missing = [str(path) for path in required_files if not path.exists()]
 if missing:
@@ -24,14 +24,20 @@ if missing:
 dist = root / 'dist'
 dist.mkdir(exist_ok=True)
 
-jar_path = dist / 'Binary-Hype-Dark.jar'
-zip_path = dist / 'Binary-Hype-Dark.zip'
+jar_path = dist / 'Binary-Hype-Theme.jar'
+zip_path = dist / 'Binary-Hype-Theme.zip'
+
+for artifact_path in (jar_path, zip_path):
+    artifact_path.unlink(missing_ok=True)
 
 jar_entries = [
     (root / 'META-INF' / 'plugin.xml', 'META-INF/plugin.xml'),
-    (root / 'BinaryHypeDark.theme.json', 'BinaryHypeDark.theme.json'),
-    (root / 'BinaryHypeDark.xml', 'BinaryHypeDark.xml'),
-    (root / 'META-INF' / 'pluginIcon.png', 'META-INF/pluginIcon.png'),
+    (root / 'BinaryHypeTheme.theme.json', 'BinaryHypeTheme.theme.json'),
+    (root / 'BinaryHypeTheme.xml', 'BinaryHypeTheme.xml'),
+    (root / 'META-INF' / 'pluginIcon.svg', 'META-INF/pluginIcon.svg'),
+    (root / 'META-INF' / 'pluginIcon_dark.svg', 'META-INF/pluginIcon_dark.svg'),
+    (root / 'icons' / 'treeCollapsedSelected.svg', 'icons/treeCollapsedSelected.svg'),
+    (root / 'icons' / 'treeExpandedSelected.svg', 'icons/treeExpandedSelected.svg'),
 ]
 
 with zipfile.ZipFile(jar_path, 'w', compression=zipfile.ZIP_DEFLATED) as jar:
@@ -39,7 +45,7 @@ with zipfile.ZipFile(jar_path, 'w', compression=zipfile.ZIP_DEFLATED) as jar:
         jar.write(source, archive_name)
 
 with zipfile.ZipFile(zip_path, 'w', compression=zipfile.ZIP_DEFLATED) as plugin_zip:
-    plugin_zip.write(jar_path, 'Binary-Hype-Dark/lib/Binary-Hype-Dark.jar')
+    plugin_zip.write(jar_path, 'Binary-Hype-Theme/lib/Binary-Hype-Theme.jar')
 
 with zipfile.ZipFile(jar_path) as jar:
     actual = set(jar.namelist())
@@ -49,7 +55,7 @@ with zipfile.ZipFile(jar_path) as jar:
 
 with zipfile.ZipFile(zip_path) as plugin_zip:
     actual = plugin_zip.namelist()
-    expected = ['Binary-Hype-Dark/lib/Binary-Hype-Dark.jar']
+    expected = ['Binary-Hype-Theme/lib/Binary-Hype-Theme.jar']
     if actual != expected:
         raise SystemExit(f"Unexpected ZIP contents: {actual}")
 

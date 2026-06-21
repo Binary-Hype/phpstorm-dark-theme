@@ -2,16 +2,16 @@
 
 ## Project
 
-Binary Hype Dark is a JetBrains IDE dark theme plugin for PhpStorm and other IntelliJ Platform IDEs.
+Binary Hype Theme is a JetBrains IDE dark theme plugin for PhpStorm and other IntelliJ Platform IDEs.
 
 ## Important files
 
-- `BinaryHypeDark.theme.json` — JetBrains UI theme definition.
-- `BinaryHypeDark.xml` — editor color scheme referenced by the theme JSON.
+- `BinaryHypeTheme.theme.json` — JetBrains UI theme definition.
+- `BinaryHypeTheme.xml` — editor color scheme referenced by the theme JSON.
 - `META-INF/plugin.xml` — plugin metadata and theme provider registration.
 - `build.sh` — builds the installable plugin artifacts.
-- `dist/Binary-Hype-Dark.jar` — generated plugin JAR.
-- `dist/Binary-Hype-Dark.zip` — generated installable plugin ZIP.
+- `dist/Binary-Hype-Theme.jar` — generated plugin JAR.
+- `dist/Binary-Hype-Theme.zip` — generated installable plugin ZIP.
 
 ## Build
 
@@ -23,14 +23,14 @@ Run:
 
 The script:
 
-1. Validates `BinaryHypeDark.theme.json` as JSON.
+1. Validates `BinaryHypeTheme.theme.json` as JSON.
 2. Verifies required source files exist.
-3. Creates `dist/Binary-Hype-Dark.jar` containing:
+3. Creates `dist/Binary-Hype-Theme.jar` containing:
    - `META-INF/plugin.xml`
-   - `BinaryHypeDark.theme.json`
-   - `BinaryHypeDark.xml`
-4. Creates `dist/Binary-Hype-Dark.zip` containing:
-   - `Binary-Hype-Dark/lib/Binary-Hype-Dark.jar`
+   - `BinaryHypeTheme.theme.json`
+   - `BinaryHypeTheme.xml`
+4. Creates `dist/Binary-Hype-Theme.zip` containing:
+   - `Binary-Hype-Theme/lib/Binary-Hype-Theme.jar`
 5. Verifies the generated JAR and ZIP contents.
 
 ## Install / test manually
@@ -40,13 +40,13 @@ Install the generated ZIP in JetBrains IDEs:
 1. Open Settings / Preferences.
 2. Go to Plugins.
 3. Use Install Plugin from Disk.
-4. Select `dist/Binary-Hype-Dark.zip`.
+4. Select `dist/Binary-Hype-Theme.zip`.
 5. Restart the IDE if prompted.
-6. Select the `Binary Hype Dark` theme.
+6. Select the `Binary Hype Theme` theme.
 
 ## Theme conventions
 
-- Theme name: `Binary Hype Dark`.
+- Theme name: `Binary Hype Theme`.
 - Parent theme: `Darcula`.
 - Main background: `#000000`.
 - Primary foreground: `#EEFFFF`.
