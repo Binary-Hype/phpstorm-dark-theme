@@ -3034,7 +3034,8 @@
         <option name="SASS_VARIABLE" baseAttributes="DEFAULT_INSTANCE_FIELD" />
         <option name="SEARCH_RESULT_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="0A0A0A" />
+                <option name="FOREGROUND" value="EEFFFF" />
+                <option name="BACKGROUND" value="1A1A1A" />
             </value>
         </option>
         <option name="SLIM_CALL" baseAttributes="DEFAULT_KEYWORD" />
