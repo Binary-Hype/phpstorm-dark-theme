@@ -1320,9 +1320,7 @@
         </option>
         <option name="IDENTIFIER_UNDER_CARET_ATTRIBUTES">
             <value>
-                <option name="BACKGROUND" value="111111" />
-                <option name="FOREGROUND" value="fffbf7" />
-                <option name="ERROR_STRIPE_COLOR" value="ff9800" />
+                <option name="BACKGROUND" value="1A1A1A" />
             </value>
         </option>
         <option name="IGNORE.BRACKET">
@@ -3327,9 +3325,6 @@
         <option name="WRITE_IDENTIFIER_UNDER_CARET_ATTRIBUTES">
             <value>
                 <option name="BACKGROUND" value="1A1A1A" />
-                <option name="FOREGROUND" value="fffbf7" />
-                <option name="ERROR_STRIPE_COLOR" value="ff9800" />
-                <option name="EFFECT_TYPE" value="2" />
             </value>
         </option>
         <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
