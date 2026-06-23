@@ -169,8 +169,8 @@
         <option name="ScrollBar.thumbColor" value="ff9800c0" />
         <option name="Scrollbar.Tabs.ThumbColor" value="ff9800c0" />
         <option name="ScrollBar.trackColor" value="212121" />
-        <option name="TAB_UNDERLINE" value="ff9800" />
-        <option name="TAB_UNDERLINE_INACTIVE" value="ff9800c0" />
+        <option name="TAB_UNDERLINE" value="05c59b" />
+        <option name="TAB_UNDERLINE_INACTIVE" value="05c59bc0" />
         <option name="TEARLINE_COLOR" value="424242" />
         <option name="TOOLTIP" value="323232" />
         <option name="VCS_ANNOTATIONS_COLOR_1" value="212121" />
