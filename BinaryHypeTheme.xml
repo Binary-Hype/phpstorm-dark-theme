@@ -3218,7 +3218,7 @@
         </option>
         <option name="TEXT_SEARCH_RESULT_ATTRIBUTES">
             <value>
-                <option name="FOREGROUND" value="212c32" />
+                <option name="FOREGROUND" value="EEFFFF" />
                 <option name="BACKGROUND" value="FFCB6B33" />
                 <option name="ERROR_STRIPE_COLOR" value="f8e71c" />
             </value>
@@ -3329,6 +3329,7 @@
         </option>
         <option name="WRITE_SEARCH_RESULT_ATTRIBUTES">
             <value>
+                <option name="FOREGROUND" value="EEFFFF" />
                 <option name="BACKGROUND" value="1A1A1A" />
             </value>
         </option>
